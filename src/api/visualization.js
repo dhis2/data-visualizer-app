@@ -70,7 +70,7 @@ export const apiSaveVisualization = (dataEngine, visualization) => {
         resource: 'visualizations',
         data: visualization,
         params: {
-            skipTranslations: 'true',
+            skipTranslation: 'true',
             skipSharing: 'true',
         },
     }
