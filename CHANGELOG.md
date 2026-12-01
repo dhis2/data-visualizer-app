@@ -1,3 +1,10 @@
+## [101.6.7](https://github.com/dhis2/data-visualizer-app/compare/v101.6.6...v101.6.7) (2026-12-01)
+
+
+### Bug Fixes
+
+* upgrade analytics to get the org unit apostrophe fix (DHIS2-17302) ([#3483](https://github.com/dhis2/data-visualizer-app/issues/3483)) ([b3aa68e](https://github.com/dhis2/data-visualizer-app/commit/b3aa68ea745a5ea7ab456edaa22b5264b5fcbaee))
+
 ## [101.6.6](https://github.com/dhis2/data-visualizer-app/compare/v101.6.5...v101.6.6) (2026-11-24)
 
 
