@@ -1,3 +1,10 @@
+## [101.6.8](https://github.com/dhis2/data-visualizer-app/compare/v101.6.7...v101.6.8) (2026-12-01)
+
+
+### Bug Fixes
+
+* send the skipTranslation param when saving a visualization ([#3482](https://github.com/dhis2/data-visualizer-app/issues/3482)) ([3685d4b](https://github.com/dhis2/data-visualizer-app/commit/3685d4b1c225b4c7c2b50272566f2fa5667dc12e))
+
 ## [101.6.7](https://github.com/dhis2/data-visualizer-app/compare/v101.6.6...v101.6.7) (2026-12-01)
 
 
