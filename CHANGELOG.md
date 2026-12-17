@@ -1,3 +1,10 @@
+## [101.6.9](https://github.com/dhis2/data-visualizer-app/compare/v101.6.8...v101.6.9) (2026-12-17)
+
+
+### Bug Fixes
+
+* upgrade analytics to wrap pivot table column header labels (DHIS2-21259) ([#3486](https://github.com/dhis2/data-visualizer-app/issues/3486)) ([6b5e8d9](https://github.com/dhis2/data-visualizer-app/commit/6b5e8d919514cf2557cd795773d4ccd21408ecbe))
+
 ## [101.6.8](https://github.com/dhis2/data-visualizer-app/compare/v101.6.7...v101.6.8) (2026-12-01)
 
 
