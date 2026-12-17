@@ -1,19 +1,18 @@
-# 
 # Translators:
 # Viktor Varland <viktor@dhis2.org>, 2020
 # 晓东 林 <13981924470@126.com>, 2022
 # Philip Larsen Donnelly, 2024
-# easylin <lin_xd@126.com>, 2025
+# easylin <lin_xd@126.com>, 2026
 # 
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2025-06-16T12:59:51.831Z\n"
+"POT-Creation-Date: 2026-11-24T12:09:32.442Z\n"
 "PO-Revision-Date: 2019-06-25 18:46+0000\n"
-"Last-Translator: easylin <lin_xd@126.com>, 2025\n"
+"Last-Translator: easylin <lin_xd@126.com>, 2026\n"
 "Language-Team: Chinese (https://app.transifex.com/hisp-uio/teams/100509/zh/)\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: zh\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
@@ -297,6 +296,9 @@ msgstr "从预定义的等级中选择"
 
 msgid "Loading data approval levels"
 msgstr "载入数据审核等级"
+
+msgid "This selection is not saved with the visualization"
+msgstr "此选择不会与可视化结果一起保存"
 
 msgid "Decimals"
 msgstr "小数"
