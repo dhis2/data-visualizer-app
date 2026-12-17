@@ -1907,10 +1907,10 @@
     classnames "^2.3.1"
     prop-types "^15.7.2"
 
-"@dhis2/analytics@^29.8.2":
-  version "29.8.2"
-  resolved "https://registry.yarnpkg.com/@dhis2/analytics/-/analytics-29.8.2.tgz#274b903a99f76b1cab6d82fc0c8ddb325355c118"
-  integrity sha512-F8ZjprcWHxFzZ+5Q1O8uQTr76WqLSunYLM4SLMbTv86wCinMKk2M/cgui0k+a8TDYZ8aAJpBJly8jleKMNKrzg==
+"@dhis2/analytics@^29.10.4":
+  version "29.10.4"
+  resolved "https://registry.yarnpkg.com/@dhis2/analytics/-/analytics-29.10.4.tgz#911b0b7efee384012a6e5ab278b8a9c5648ab145"
+  integrity sha512-DqmQ6xkSPjWc8opdzUumJC1p5VWgSo1Ufk1BC+oV/vTPQXP73bhbhLfN5dpWsrVEtFuAQm+PHs6W99yCR0ML0Q==
   dependencies:
     "@dhis2/multi-calendar-dates" "^1.2.2"
     "@dnd-kit/core" "^6.0.7"
